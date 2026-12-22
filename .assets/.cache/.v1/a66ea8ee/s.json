@@ -1,1 +1,1 @@
-{"run":"50932282538","url":"","port":"","health":"","restarts":0,"up":18789,"ts":1797917002,"status":"running","err":"01:12:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway","next":"","next_ts":0}
+{"run":"50932282538","url":"","port":"","health":"","restarts":0,"up":19091,"ts":1797917304,"status":"running","err":"01:12:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway","next":"","next_ts":0}
