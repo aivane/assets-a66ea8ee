@@ -1,1 +1,1 @@
-{"run":"50932282538","url":"","port":"","health":"","restarts":0,"up":20600,"ts":1797918813,"status":"running","err":"01:12:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway","next":"","next_ts":0}
+{"run":"50932282538","url":"","port":"","health":"","restarts":0,"up":20726,"ts":1797918939,"status":"running","err":"01:12:06 | ERROR | aiogram.dispatcher | Failed to fetch updates - TelegramServerError: Telegram server says - Bad Gateway","next":"lorddigitalpay-arch/assets-a66ea8ee","next_ts":1797918939}
